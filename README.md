@@ -1,108 +1,42 @@
-# \# 📢 Canal de Ouvidoria
 
-# \## 📌 Sobre o Projeto
+# 📢 Canal de Ouvidoria
 
-O **Canal de Ouvidoria** é um sistema desenvolvido em Python que permite registrar e gerenciar reclamações por meio de um menu interativo executado no terminal.
+## 📌 Sobre o Projeto
 
-O projeto foi desenvolvido com o objetivo de praticar conceitos fundamentais da linguagem Python, como estruturas condicionais, estruturas de repetição, listas e manipulação de dados.
+O **Canal de Ouvidoria** é um sistema desenvolvido em Python para registrar e gerenciar reclamações por meio de um menu interativo no terminal.
 
-# \## 🚀 Funcionalidades
+O projeto tem como objetivo praticar conceitos de **Programação Estruturada**, lógica de programação e gerenciamento de dados utilizando MySQL.
 
-O sistema possui as seguintes funcionalidades:
+## 🚀 Funcionalidades
 
-1\. **Listar Reclamações:** Exibe todas as reclamações registradas.
+- Listar reclamações;
+- Adicionar reclamações;
+- Pesquisar reclamações;
+- Remover reclamações;
+- Consultar quantidade de reclamações;
+- Editar reclamações;
+- Encerrar o sistema.
 
-2\. **Adicionar Reclamação:** Permite cadastrar uma nova reclamação.
+## 🛠️ Tecnologias Utilizadas
 
-3\. **Pesquisar Reclamação:** Busca reclamações por palavras ou expressões.
+- **Python 3:** desenvolvimento do sistema;
+- **Programação Estruturada:** estruturas condicionais, repetição e funções;
+- **MySQL:** Sistema de Gerenciamento de Banco de Dados (SGBD);
+- **SQL:** manipulação e gerenciamento de dados.
 
-4\. **Remover Reclamação:** Exclui uma reclamação selecionada pelo usuário.
+## 📚 Conceitos Praticados
 
-5\. **Quantidade de Reclamações:** Informa o total de reclamações cadastradas.
+- Lógica de programação;
+- Estruturas de decisão e repetição;
+- Modularização com funções;
+- Manipulação de dados;
+- Operações CRUD (Create, Read, Update e Delete);
+- Banco de dados relacional.
 
-6\. **Substituir Reclamação:** Permite editar uma reclamação existente.
+## 👨‍💻 Autor
 
-7\. **Sair:** Encerra a execução do sistema.
+**Pedro Kluivert**
 
-# \## 🛠️ Tecnologias Utilizadas
+Desenvolvido como projeto de prática e aprendizado em Python e Banco de Dados.
 
-\- Python 3
-
-\- Estruturas condicionais (`if`, `elif`, `else`)
-
-\- Estrutura de repetição (`while` e `for`)
-
-\- Listas (`list`)
-
-\- Funções de entrada e saída (`input()` e `print()`)
-
-\- Métodos de listas (`append()` e `pop()`)
-
-# \## 📋 Exemplo de Funcionamento
-Ao executar o programa, será apresentado o seguinte menu:
-
-```text
-
---------------------------------------------------
-
-                 Canal de Ouvidoria
-
---------------------------------------------------
-
-                 Menu Principal
-
-
-1) Listar Reclamações
-
-2) Adicionar Reclamação
-
-3) Pesquisar Reclamação
-
-4) Remover Reclamação
-
-5) Quantidade de Reclamações
-
-6) Substituir Reclamação
-
-7) Sair
- 
-
-Digite sua opção:
-
-```
-
-
-# \## 📚 Conceitos Praticados
-
-Este projeto contribuiu para o desenvolvimento dos seguintes conhecimentos:
-
-\- Lógica de programação;
-
-\- Manipulação de listas;
-
-\- Controle de fluxo;
-
-\- Estruturas de decisão;
-
-\- Estruturas de repetição;
-
-\- Operações de inclusão, pesquisa, alteração e exclusão de dados (CRUD).
-
-# \## ⚠️ Observações
-\- Os dados são armazenados temporariamente em uma lista.
-
-\- As reclamações não são salvas em banco de dados.
-
-\- Ao encerrar o programa, todas as informações cadastradas são perdidas.
-
-# \## 👨‍💻 Autor
-by Pedro Kluivert
-
-Desenvolvido como projeto de prática e aprendizado em Python.
-
-**Tecnologia:** Python 3
-
-# ⭐ Se gostou do projeto, deixe uma estrela no repositório!
-
-
-
+⭐ Se gostou do projeto, deixe uma estrela no repositório!
