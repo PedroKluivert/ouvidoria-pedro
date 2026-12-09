@@ -1,0 +1,5 @@
+CREATE SCHEMA ouvidoria;
+
+CREATE TABLE reclamacoes(id INT AUTO_INCREMENT,
+                        reclamacao VARCHAR(200) NOT NULL,
+                        PRIMARY KEY(id));
